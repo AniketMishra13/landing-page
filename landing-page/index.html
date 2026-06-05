@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Accessible landing page with WCAG compliant contact form.">
+
+    <title>Accessible Landing Page</title>
+
+    <link
+        rel="stylesheet"
+        href="css/styles.css">
+</head>
+<body>
+
+     <!-- Skip Link -->
+
+    <a
+        href="#main-content"
+        class="skip-link">
+        Skip to Main Content
+    </a>
+
+    <!-- Header -->
+
+    <header class="site-header">
+
+        <nav
+            class="navigation"
+            aria-label="Primary Navigation">
+
+            <div class="site-logo">
+                AccessibleSite
+            </div>
+
+            <ul class="navigation-list">
+                <li>
+                    <a href="#hero">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact">
+                        Contact
+                    </a>
+                </li>
+            </ul>
+
+            <button
+                type="button"
+                id="themeToggleButton"
+                class="theme-toggle-button"
+                aria-label="Toggle dark mode">
+                🌙
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- Main -->
+
+    <main id="main-content">
+
+        <!-- Hero Section -->
+
+        <section
+            id="hero"
+            class="hero-section">
+
+            <div class="hero-content">
+
+                <h1>
+                    Build Accessible Experiences
+                </h1>
+
+                <p>
+                    Creating inclusive digital products that
+                    everyone can use, regardless of ability.
+                </p>
+
+                <button
+                    type="button"
+                    id="openModalButton"
+                    class="primary-button">
+                    Learn More
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+
+        <section
+            id="contact"
+            class="contact-section">
+
+            <div class="contact-container">
+
+                <h2>
+                    Contact Us
+                </h2>
+
+                <form
+                    id="contactForm"
+                    class="contact-form"
+                    novalidate>
+
+                    <div class="form-grid">
+
+                        <!-- First Name -->
+
+                        <div class="form-group">
+
+                            <label for="firstName">
+                                First Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="firstName"
+                                name="firstName"
+                                required
+                                aria-required="true"
+                                aria-describedby="firstNameError">
+
+                            <span
+                                id="firstNameError"
+                                class="error-message"
+                                aria-live="polite">
+                            </span>
+
+                        </div>
+
+                        <!-- Last Name -->
+
+                        <div class="form-group">
+
+                            <label for="lastName">
+                                Last Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="lastName"
+                                name="lastName"
+                                required
+                                aria-required="true"
+                                aria-describedby="lastNameError">
+
+                            <span
+                                id="lastNameError"
+                                class="error-message"
+                                aria-live="polite">
+                            </span>
+
+                        </div>
+
+                        <!-- Email -->
+
+                        <div class="form-group">
+
+                            <label for="emailAddress">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="emailAddress"
+                                name="emailAddress"
+                                required
+                                aria-required="true"
+                                aria-describedby="emailError">
+
+                            <span
+                                id="emailError"
+                                class="error-message"
+                                aria-live="polite">
+                            </span>
+
+                        </div>
+
+                        <!-- Phone -->
+
+                        <div class="form-group">
+
+                            <label for="phoneNumber">
+                                Phone Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="phoneNumber"
+                                name="phoneNumber"
+                                required
+                                aria-required="true"
+                                aria-describedby="phoneError">
+
+                            <span
+                                id="phoneError"
+                                class="error-message"
+                                aria-live="polite">
+                            </span>
+
+                        </div>
+
+                        <!-- Company -->
+
+                        <div class="form-group full-width">
+
+                            <label for="companyName">
+                                Company Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="companyName"
+                                name="companyName"
+                                required
+                                aria-required="true"
+                                aria-describedby="companyError">
+
+                            <span
+                                id="companyError"
+                                class="error-message"
+                                aria-live="polite">
+                            </span>
+
+                        </div>
+
+                        <!-- Message -->
+
+                        <div class="form-group full-width">
+
+                            <label for="message">
+                                Message
+                            </label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                maxlength="500"
+                                required
+                                aria-required="true"
+                                aria-describedby="messageCounter messageError">
+                            </textarea>
+
+                            <div
+                                id="messageCounter"
+                                class="character-counter"
+                                aria-live="polite">
+                                0 / 500 characters
+                            </div>
+
+                            <span
+                                id="messageError"
+                                class="error-message"
+                                aria-live="polite">
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Submit -->
+
+                    <button
+                        type="submit"
+                        class="submit-button">
+                        Submit
+                    </button>
+
+                    <div
+                        id="successMessage"
+                        class="success-message"
+                        aria-live="assertive">
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+
+        <p>
+            © 2026 AccessibleSite.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- Modal -->
+
+    <div
+        id="modal"
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+        aria-describedby="modalDescription"
+        hidden>
+
+        <div class="modal-content">
+
+            <h2 id="modalTitle">
+                Accessibility Matters
+            </h2>
+
+            <p id="modalDescription">
+                Accessibility ensures everyone can use your
+                website regardless of physical, visual,
+                hearing, or cognitive abilities.
+            </p>
+
+            <button
+                type="button"
+                id="closeModalButton"
+                class="primary-button">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
